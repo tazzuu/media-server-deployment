@@ -2,7 +2,7 @@
 services:
     maintainerr:
         container_name: maintainerr
-        image: ghcr.io/jorenn92/maintainerr:latest
+        image: ghcr.io/maintainerr/maintainerr:latest
         user: 1000:1000
         volumes:
           - type: bind
